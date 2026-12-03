@@ -2,6 +2,14 @@
 
 QuantEcon Notebook Gallery - sharing notebooks on computational economics
 
+## Community notebooks
+
+1. [How much GDP does a dollar of government spending buy?](ipynb/jorge_alonso_ortiz-government_spending_multipliers.ipynb)
+   - *Author:* Jorge Alonso Ortiz
+   - *Programming Language:* Python
+   - *Contributed:* 2026 Dec 03
+   - *Summary:* Estimate two- and four-year U.S. government spending multipliers using historical military spending news. See how much of the evidence comes from World War II and how weak instruments change the conclusions.
+
 ## notes.quantecon.org Notebook Gallery
 
 1. [OLS and ML estimations with Julia JuMP](ipynb/mizuhiro_suzuki-jump_estimation_basic.ipynb)
